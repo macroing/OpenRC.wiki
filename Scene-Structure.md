@@ -12,15 +12,6 @@ Camera:
 	float:		Look_At_X							---
 	float:		Look_At_Y							---
 	float:		Look_At_Z							---
-	float:		ONB_U_X								[0.0-1.0)
-	float:		ONB_U_Y								[0.0-1.0)
-	float:		ONB_U_Z								[0.0-1.0)
-	float:		ONB_V_X								[0.0-1.0)
-	float:		ONB_V_Y								[0.0-1.0)
-	float:		ONB_V_Z								[0.0-1.0)
-	float:		ONB_W_X								[0.0-1.0)
-	float:		ONB_W_Y								[0.0-1.0)
-	float:		ONB_W_Z								[0.0-1.0)
 	float:		View_Plane_Distance					---
 
 Light:
