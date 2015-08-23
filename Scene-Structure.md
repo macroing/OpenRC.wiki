@@ -13,6 +13,7 @@ Camera:
 	float:		Look_At_Y							---
 	float:		Look_At_Z							---
 	float:		View_Plane_Distance					---
+	float:		Zoom								---
 
 Light:
 	float:		Type								PointLight=1.0
