@@ -82,7 +82,7 @@ Sphere:
 	float:		Radius								---
 
 Texture:
-	int:		Type								Solid=1, Decal=2
+	int:		Type								Solid=1, Decal=2, NormalMap=3
 	int:		Size								---
 	int:		Width								---
 	int:		Height								---
