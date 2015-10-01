@@ -17,7 +17,7 @@ Camera:
 
 Light:
 	float:		Type								PointLight=1.0
-	float:		Size								---
+	float:		Size								Represents the entire Light structure.
 	float[]:	Data[Size-2]						---
 
 Material:
@@ -68,7 +68,7 @@ Scene:
 
 Shape:
 	float:		Type								Plane=2.0, Sphere=1.0, Triangle=3.0
-	float:		Size								---
+	float:		Size								Represents the entire Shape structure.
 	float:		Material_Offset						---
 	float[]:	Data[Size-3]						---
 
@@ -83,7 +83,7 @@ Sphere:
 
 Texture:
 	int:		Type								Solid=1, Decal=2, NormalMap=3
-	int:		Size								---
+	int:		Size								Represents the entire Texture structure.
 	int:		Width								---
 	int:		Height								---
 	int[]:		Data[Size-4]						---
