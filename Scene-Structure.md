@@ -21,18 +21,18 @@ Light:
 	float[]:	Data[Size-2]						---
 
 Material:
-	float:		Ambient_Color_R						[0.0, 1.0)
-	float:		Ambinet_Color_G						[0.0, 1.0)
-	float:		Ambinet_Color_B						[0.0, 1.0)
-	float:		Ambinet_Intensity					[0.0, 1.0)
-	float:		Diffuse_Color_R						[0.0, 1.0)
-	float:		Diffuse_Color_G						[0.0, 1.0)
-	float:		Diffuse_Color_B						[0.0, 1.0)
-	float:		Diffuse_Intensity					[0.0, 1.0)
-	float:		Specular_Color_R					[0.0, 1.0)
-	float:		Specular_Color_G					[0.0, 1.0)
-	float:		Specular_Color_B					[0.0, 1.0)
-	float:		Specular_Intensity					[0.0, 1.0)
+	float:		Ambient_Color_R						[0.0, 1.0]
+	float:		Ambinet_Color_G						[0.0, 1.0]
+	float:		Ambinet_Color_B						[0.0, 1.0]
+	float:		Ambinet_Intensity					[0.0, 1.0]
+	float:		Diffuse_Color_R						[0.0, 1.0]
+	float:		Diffuse_Color_G						[0.0, 1.0]
+	float:		Diffuse_Color_B						[0.0, 1.0]
+	float:		Diffuse_Intensity					[0.0, 1.0]
+	float:		Specular_Color_R					[0.0, 1.0]
+	float:		Specular_Color_G					[0.0, 1.0]
+	float:		Specular_Color_B					[0.0, 1.0]
+	float:		Specular_Intensity					[0.0, 1.0]
 	float:		Specular_Power						---
 	float:		Reflection							---
 	float:		Refraction							---
@@ -43,9 +43,9 @@ Plane:
 	float:		Type								2.0
 	float:		Size								6.0
 	float:		Material_Offset						---
-	float:		Surface_Normal_X					[0.0, 1.0)
-	float:		Surface_Normal_Y					[0.0, 1.0)
-	float:		Surface_Normal_Z					[0.0, 1.0)
+	float:		Surface_Normal_X					[0.0, 1.0]
+	float:		Surface_Normal_Y					[0.0, 1.0]
+	float:		Surface_Normal_Z					[0.0, 1.0]
 
 PointLight:
 	float:		Type								1.0
@@ -101,7 +101,7 @@ Triangle:
 	float:		C_X									---
 	float:		C_Y									---
 	float:		C_Z									---
-	float:		Surface_Normal_X					[0.0, 1.0)
-	float:		Surface_Normal_Y					[0.0, 1.0)
-	float:		Surface_Normal_Z					[0.0, 1.0)
+	float:		Surface_Normal_X					[0.0, 1.0]
+	float:		Surface_Normal_Y					[0.0, 1.0]
+	float:		Surface_Normal_Z					[0.0, 1.0]
 ```
