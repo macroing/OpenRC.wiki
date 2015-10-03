@@ -1,6 +1,10 @@
 At the moment it's not straightforward to define a scene in OpenRC. This shortcoming will be remedied by a library and its scene structure format. They will both be called OpenSL, which is an acronym for Open Scene Library. The filename extension will be _.osl_.
 
 The following scene structure format is an early draft, so it may be changed at any point.
+
+Note, however, that the size provided as part of a structure does not refer to how many bytes to read. Instead, it refers to how many times a given data type should be read, where the data type depends on the current structure. Some structures use ints, whereas others use floats.
+
+All data types use Big Endian as endianness, which is the default for Java.
 ```
 Camera:
 	float:		Eye_X								---
