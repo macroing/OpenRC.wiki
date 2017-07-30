@@ -26,9 +26,9 @@ Light:
 
 Material:
 	float:		Ambient_Color_R						[0.0, 1.0]
-	float:		Ambinet_Color_G						[0.0, 1.0]
-	float:		Ambinet_Color_B						[0.0, 1.0]
-	float:		Ambinet_Intensity					[0.0, 1.0]
+	float:		Ambient_Color_G						[0.0, 1.0]
+	float:		Ambient_Color_B						[0.0, 1.0]
+	float:		Ambient_Intensity					[0.0, 1.0]
 	float:		Diffuse_Color_R						[0.0, 1.0]
 	float:		Diffuse_Color_G						[0.0, 1.0]
 	float:		Diffuse_Color_B						[0.0, 1.0]
